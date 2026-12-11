@@ -8,7 +8,7 @@
   "use strict";
 
   const CLAVE = "intro-sonada";
-  const sonido = new Audio("media/audio/intro-beatdrop-1s.mp3");
+  const sonido = new Audio("media/sonido/intro-beatdrop-1s.mp3");
   sonido.volume = 0.6;
 
   function yaSono() {

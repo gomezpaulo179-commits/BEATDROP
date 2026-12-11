@@ -96,6 +96,6 @@
   video.addEventListener("ended", actualizarBoton);
 
   video.addEventListener("error", () => {
-    console.error("Error al cargar el vídeo. Revisa la ruta de la carpeta media/video/.");
+    console.error("Error al cargar el vídeo. Revisa la ruta de la carpeta video/.");
   }, true);
 })();
