@@ -8,8 +8,16 @@
   "use strict";
 
   const CLAVE = "intro-sonada";
-  const sonido = new Audio("media/sonido/intro-beatdrop-1s.mp3");
-  sonido.volume = 0.6;
+  // El elemento <audio id="sonido-intro"> está en la página (con controles visibles)
+  let sonido = null;
+
+  function obtenerAudio() {
+    if (!sonido) {
+      sonido = document.getElementById("sonido-intro");
+      if (sonido) sonido.volume = 0.6;
+    }
+    return sonido;
+  }
 
   function yaSono() {
     try {
@@ -28,7 +36,9 @@
   }
 
   function reproducir() {
-    return sonido.play().then(marcarSonado);
+    const audio = obtenerAudio();
+    if (!audio) return Promise.reject(new Error("Falta #sonido-intro"));
+    return audio.play().then(marcarSonado);
   }
 
   function alPrimerGesto() {

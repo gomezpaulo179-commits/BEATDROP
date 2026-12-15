@@ -34,7 +34,7 @@ Autor: **Paulo**
 ## Estructura del proyecto
 
 ```
-proyecto RA2 IW/
+src/
 ├── Inicio.html
 ├── Buscador.html
 ├── Biblioteca.html
@@ -43,7 +43,7 @@ proyecto RA2 IW/
 ├── README.md
 ├── css/
 │   └── main.css          # CSS compilado (lo que cargan las páginas)
-├── sass/                 # Código fuente de los estilos
+├── MiApp/                # Código fuente de los estilos (Sass propio)
 │   ├── main.scss         # Punto de entrada
 │   ├── _variables.scss   # Paleta, temas, medidas
 │   ├── _mixins.scss      # Funciones reutilizables
@@ -58,13 +58,13 @@ proyecto RA2 IW/
 │       ├── _biblioteca.scss
 │       ├── _crear.scss
 │       └── _perfil.scss
-├── scss/                 # Código fuente de Bootstrap 5.3 (se importa desde sass/)
+├── scss/                 # Código fuente de Bootstrap 5.3 (se importa desde MiApp/)
 ├── js/
 │   ├── tema.js           # Modo claro/oscuro
 │   ├── biblioteca.js     # Pestañas y diálogo de playlists
 │   ├── crear.js          # Zonas de subida de archivos
 │   └── buscador.js       # Formulario de búsqueda
-└── media/                # Recursos finales optimizados (img/, audio/, video/)
+└── media/                # Recursos finales optimizados (img/, sonido/, video/)
 ```
 
 ## Cómo ejecutarlo
@@ -77,17 +77,17 @@ npx serve .
 
 ## Compilar los estilos (Sass)
 
-Los estilos se escriben en `sass/` y se compilan a `css/main.css`, que es el único archivo que cargan las páginas.
+Los estilos se escriben en `MiApp/` y se compilan a `css/main.css`, que es el único archivo que cargan las páginas.
 
 ```bash
 npm install -g sass
-sass sass/main.scss css/main.css --style=compressed --no-source-map
+sass MiApp/main.scss css/main.css --style=compressed --no-source-map
 ```
 
 Para desarrollar con recompilación automática:
 
 ```bash
-sass --watch sass/main.scss:css/main.css
+sass --watch MiApp/main.scss:css/main.css
 ```
 
 ## Arquitectura de estilos

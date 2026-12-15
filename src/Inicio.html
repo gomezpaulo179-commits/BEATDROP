@@ -24,6 +24,14 @@
     </header>
 
     <main class="pagina">
+        <section class="mb-4" aria-labelledby="titulo-sonido">
+            <h2 class="pagina__subtitulo" id="titulo-sonido">Sonido de entrada</h2>
+            <audio id="sonido-intro" controls preload="auto">
+                <source src="media/sonido/intro-beatdrop-1s.ogg" type="audio/ogg">
+                <source src="media/sonido/intro-beatdrop-1s.mp3" type="audio/mpeg">
+                Tu navegador no puede reproducir este audio.
+            </audio>
+        </section>
         <header>
             <h1 class="pagina__titulo">Inicio</h1>
         </header>
@@ -62,19 +70,19 @@
             <ul class="row row-cols-2 row-cols-md-3 g-4 list-unstyled m-0">
                 <li class="col">
                     <figure class="galeria__elemento galeria__elemento--video" id="abrir-video">
-                        <img class="galeria__imagen" src="media/img/Lil Sanz.webp" alt="Lil Sanz" width="180" height="240" loading="lazy">
+                        <picture><source type="image/webp" srcset="media/img/Lil_Sanz-360.webp 360w, media/img/Lil_Sanz-720.webp 720w" sizes="180px"><img class="galeria__imagen" src="media/img/Lil_Sanz-360.jpg" srcset="media/img/Lil_Sanz-360.jpg 360w, media/img/Lil_Sanz-720.jpg 720w" sizes="180px" alt="Lil Sanz" width="180" height="240" loading="lazy"></picture>
                         <figcaption class="galeria__pie">Lil Sanz</figcaption>
                     </figure>
                 </li>
                 <li class="col">
                     <figure class="galeria__elemento">
-                        <img class="galeria__imagen" src="media/img/Oscar_Cortez.webp" alt="Oscar Cortez" width="180" height="240" loading="lazy">
+                        <picture><source type="image/webp" srcset="media/img/Oscar_Cortez-360.webp 360w, media/img/Oscar_Cortez-720.webp 720w" sizes="180px"><img class="galeria__imagen" src="media/img/Oscar_Cortez-360.jpg" srcset="media/img/Oscar_Cortez-360.jpg 360w, media/img/Oscar_Cortez-720.jpg 720w" sizes="180px" alt="Oscar Cortez" width="180" height="240" loading="lazy"></picture>
                         <figcaption class="galeria__pie">Oscar Cortez</figcaption>
                     </figure>
                 </li>
                 <li class="col">
                     <figure class="galeria__elemento">
-                        <img class="galeria__imagen" src="media/img/Triple_Porcion.webp" alt="Triple Porción" width="180" height="240" loading="lazy">
+                        <picture><source type="image/webp" srcset="media/img/Triple_Porcion-360.webp 360w, media/img/Triple_Porcion-720.webp 720w" sizes="180px"><img class="galeria__imagen" src="media/img/Triple_Porcion-360.jpg" srcset="media/img/Triple_Porcion-360.jpg 360w, media/img/Triple_Porcion-720.jpg 720w" sizes="180px" alt="Triple Porción" width="180" height="240" loading="lazy"></picture>
                         <figcaption class="galeria__pie">Triple Porción</figcaption>
                     </figure>
                 </li>
@@ -86,13 +94,13 @@
             <ul class="row row-cols-2 row-cols-md-3 g-4 list-unstyled m-0">
                 <li class="col">
                     <figure class="galeria__elemento">
-                        <img class="galeria__imagen" src="media/img/Damian_Vance.webp" alt="Podcast X" width="180" height="240" loading="lazy">
+                        <picture><source type="image/webp" srcset="media/img/Damian_Vance-360.webp 360w, media/img/Damian_Vance-720.webp 720w" sizes="180px"><img class="galeria__imagen" src="media/img/Damian_Vance-360.jpg" srcset="media/img/Damian_Vance-360.jpg 360w, media/img/Damian_Vance-720.jpg 720w" sizes="180px" alt="Podcast X" width="180" height="240" loading="lazy"></picture>
                         <figcaption class="galeria__pie">Podcast X</figcaption>
                     </figure>
                 </li>
                 <li class="col">
                     <figure class="galeria__elemento">
-                        <img class="galeria__imagen" src="media/img/Euphanasia.webp" alt="Podcast Y" width="180" height="240" loading="lazy">
+                        <picture><source type="image/webp" srcset="media/img/Euphanasia-360.webp 360w, media/img/Euphanasia-720.webp 720w" sizes="180px"><img class="galeria__imagen" src="media/img/Euphanasia-360.jpg" srcset="media/img/Euphanasia-360.jpg 360w, media/img/Euphanasia-720.jpg 720w" sizes="180px" alt="Podcast Y" width="180" height="240" loading="lazy"></picture>
                         <figcaption class="galeria__pie">Podcast Y</figcaption>
                     </figure>
                 </li>
@@ -102,7 +110,7 @@
 
     <!-- Reproductor a pantalla completa (estilo "Reproduciendo" de Spotify) -->
     <dialog class="reproductor" id="dialogo-video" aria-labelledby="titulo-video" tabindex="-1">
-        <video class="reproductor__video" id="video-lilsanz" playsinline preload="metadata">
+        <video class="reproductor__video" id="video-lilsanz" controls playsinline preload="metadata">
             <source src="media/video/LilSanz.webm" type="video/webm">
             <source src="media/video/LilSanz.mp4" type="video/mp4">
             Tu navegador no puede reproducir este vídeo.
